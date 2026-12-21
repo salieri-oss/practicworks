@@ -422,8 +422,6 @@ how to fix it, please visit the webpage mentioned above.
 
 **6. Три рядки з власних виводів, про які не йшлося на лекції 1:**
 
-**6. Три рядки з власних виводів, про які не йшлося на лекції 1:**
-
 |№|Рядок виводу|Джерело (номер завдання)|
 |-|-|-|
 |1|`* ALPN: server did not agree on a protocol. Uses default.`|A.1|
